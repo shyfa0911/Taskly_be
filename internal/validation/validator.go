@@ -12,7 +12,7 @@ import (
 
 var Validate = validator.New()
 
-func init() {
+func init() { //init bisa dijalankan berkali kali kalau main sekali aja
 	Validate.RegisterTagNameFunc(func(fld reflect.StructField) string {
 		name := strings.Split(fld.Tag.Get("json"), ",")[0]
 

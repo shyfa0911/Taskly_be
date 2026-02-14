@@ -48,5 +48,5 @@ func main() {
 	app.Static("/openapi.json", "./docs/swagger.json")
 	app.Static("/docs", "./public")
 
-	log.Fatal(app.Listen(":4002"))
+	log.Fatal(app.Listen(":3000"))
 }
